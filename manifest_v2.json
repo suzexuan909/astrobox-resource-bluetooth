@@ -5,9 +5,9 @@
     "name": "bluetooth",
     "description": "安装步骤：\n1. \n确认手环上已经安装并激活 Canopus 模块管理器；\n2. \n在 AstroBox 的本地安装/模块安装入口选择这个  .canopus  文件；\n3. \n打开 Canopus 管理器 → 「模块」→ 找到  bluetooth_audio  或「蓝牙音频扩展」→ 启用；\n4. \n重启手环，重新切换到管理器的激活表盘并点击 Run；\n5. \n应用列表出现「耳机」后进入，让耳机进入配对模式，点击「开始扫描」并连接。\n\n如果误触连接上次耳机,且耳机不在身旁又有连接其他耳机，可进行重启手环处理。",
     "preview": [
-      "media/Image_1796523837843_388.jpg",
-      "media/Image_1796523834454_311.jpg",
-      "media/Image_1796523836448_388.webp"
+      "media/Image_1796533934610_682.jpg",
+      "media/Image_1796533937104_528.jpg",
+      "media/Image_1796533935997_836.jpg"
     ],
     "icon": "media/Image_1796524130080_636.png",
     "cover": "media/Image_1796528319115_578.jpg",
